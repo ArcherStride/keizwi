@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+url: https://www.sebastianstoeckl.com/crypto2/dev/
+template:
+  bootstrap: 5
+  bootswatch: spacelab
+navbar:
+  bg: primary
